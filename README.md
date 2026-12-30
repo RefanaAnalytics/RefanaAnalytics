@@ -2,7 +2,7 @@
 
 ### Aspiring Data Analyst | BA Economics Graduate (2027)
 
-<img align="right" alt="Women Data Analytics" width="320" src="https://cdn.dribbble.com/userupload/38678196/file/original-678248a1fa3373cd23221944c1029c4f.png?resize=752x&vertical=center">
+<img align="right" alt="Women Data Analytics" width="320" src="https://cdn.dribbble.com/userupload/16714487/file/original-bb460608edacec14089f545292b39757.mp4">
 
 - 📊 Interested in **Data Analytics & Business Intelligence**
 - 🌱 Currently learning **SQL, Power BI, Python & AI/ML**

@@ -2,7 +2,7 @@
 
 ### Aspiring Data Analyst | BA Economics Graduate (2027)
 
-<img align="right" alt="Data Analyst" width="320" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif">
+<img align="right" alt="M.A. Refana Data Analyst" width="300" src="./analyst.png">
 
 - 📊 Interested in **Data Analytics & Business Intelligence**
 - 🌱 Currently learning **SQL, Power BI, Python & AI/ML**

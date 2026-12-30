@@ -2,7 +2,7 @@
 
 ### Aspiring Data Analyst | BA Economics Graduate (2027)
 
-https://dribbble.com/shots/15296080-Girl-and-laptop
+<img align="right" alt="Data Analytics" width="320" src="https://dribbble.com/shots/18880777-Remote-worker">
 
 - 📊 Interested in **Data Analytics & Business Intelligence**
 - 🌱 Currently learning **SQL, Power BI, Python & AI/ML**
